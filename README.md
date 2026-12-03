@@ -49,7 +49,9 @@ If you would like to add such card, feel free and visit this project readme.
 #### A Christmas tree screensaver
 
 A [Christmas tree screensaver](https://github.com/AVFaletyonok/CSharpChristmasTree),  
-which is written in C#, will decorate your desktop and create a festive New Year’s atmosphere 🎄.  
+which is written in C# and uses two threads(tree and snow particles),  
+will decorate your desktop and create a festive Christmas and New Year’s atmosphere 🎄.  
+Even outside the winter season, it lets you relive the freshness of winter and the magic of Christmas Eve.  
 <img src="materials%2Fpictures%2FChristmasTreePlay.gif" alt="ChristmasTreePlay.gif" width="550" height="300">
 
 #### A Tetris game
