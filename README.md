@@ -34,6 +34,18 @@ If you would like to add such card, feel free and visit this project readme.
 
 ### My projects
 
+#### Some of my Academic projects in School-21:
+
+- [Machine learning: Project_1_Introduction](https://github.com/AVFaletyonok/PythonMachineLearning/tree/master/ML.Project_1);
+- [Machine learning: Project_2_Supervised_learning](https://github.com/AVFaletyonok/PythonMachineLearning/tree/master/ML2_Supervised_learning);
+- [Machine learning: Project_3_Validation](https://github.com/AVFaletyonok/PythonMachineLearning/tree/master/ML3_Validation).
+  
+
+- [C_Tetris](https://github.com/AVFaletyonok/C_Tetris): an implementation of the Tetris game in the C;
+- [C_Matrix](https://github.com/AVFaletyonok/C_Matrix): an implementation of the matrix.h library in C;
+- [C_Decimal](https://github.com/AVFaletyonok/C_Decimal): an implementation the s21_decimal.h library in C;
+- [C_Stringplus](https://github.com/AVFaletyonok/C_Stringplus): an implementation of my own implementation of the string.h library in C.
+
 #### A Tetris game
 The Tetris game with classic mechanics,  
 is written in C around a finite-state machine, using the ncurses library and built with a Makefile.  
