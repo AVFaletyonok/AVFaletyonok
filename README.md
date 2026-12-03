@@ -46,15 +46,21 @@ If you would like to add such card, feel free and visit this project readme.
 - [C_Decimal](https://github.com/AVFaletyonok/C_Decimal): an implementation the s21_decimal.h library in C;
 - [C_Stringplus](https://github.com/AVFaletyonok/C_Stringplus): an implementation of my own implementation of the string.h library in C.
 
+#### A Christmas tree screensaver
+
+A [Christmas tree screensaver](https://github.com/AVFaletyonok/CSharpChristmasTree),  
+which is written in C#, will decorate your desktop and create a festive New Year’s atmosphere 🎄.  
+<img src="materials%2Fpictures%2FChristmasTreePlay.gif" alt="ChristmasTreePlay.gif" width="550" height="300">
+
 #### A Tetris game
 The Tetris game with classic mechanics,  
 is written in C around a finite-state machine, using the ncurses library and built with a Makefile.  
 Unit tests cover 90.9% of the code (check library) - [C_Tetris](https://github.com/AVFaletyonok/C_Tetris).  
-<img src="materials%2Fpictures%2FTheTetrisPlay.gif" alt="TheTetrisPlay.gif" width="465" height="350">
+<img src="materials%2Fpictures%2FTheTetrisPlay.gif" alt="TheTetrisPlay.gif" width="550" height="410">
 
 #### A Snake game
 The Snake game is developed in MS Excel with VBA in the distant 2019 - [VBATheSnake](https://github.com/AVFaletyonok/VBATheSnake).  
-<img src="materials%2Fpictures%2FTheSnakePlay.gif" alt="TheSnakePlay.gif" width="465" height="350">
+<img src="materials%2Fpictures%2FTheSnakePlay.gif" alt="TheSnakePlay.gif" width="550" height="435">
 
 Be my guest and see my other projects)
 
