@@ -36,7 +36,7 @@ If you would like to add such card, feel free and visit this project readme.
 
 #### Some of my academic projects in Innopolis University course  
 "Разработка ПО с применением технологий Java Enterprise Edition" (middle java-разработчик):
-- [MVP bank service](https://github.com/AVFaletyonok/JavaEE_Innopolis/tree/homeworks/homework01/FinalAttestation) | Java, Spring Boot 3, PostgreSQL, Flyway, Kafka, Mail smtp sender;
+- [MVP bank service](https://github.com/AVFaletyonok/JavaEE_Innopolis/tree/homeworks/homework01/FinalAttestation) | Java, Spring Boot 3, PostgreSQL, Flyway, Kafka, Mail smtp sender, Spring Security;
 - [Earthquake service](https://github.com/AVFaletyonok/JavaEE_Innopolis/tree/master/III_Spring%26SpringBoot/3.3.2_SpringH2Population) | Java, Spring Boot 3, PostgreSQL, Spring RestClient;
 - [Student service](https://github.com/AVFaletyonok/JavaEE_Innopolis/tree/homeworks/homework01/III_Spring%26SpringBoot/3.4.0_SpringKafka) | Java, Spring Boot 3, PostgreSQL, Spring RestClient, Spring AOP, Kafka;
 - [Note service](https://github.com/AVFaletyonok/JavaEE_Innopolis/tree/master/III_Spring%26SpringBoot/3.1.4_SpringBootSetting) | Java, Spring Boot 3, PostgreSQL, Actuator (health, prometheus endpoint).
