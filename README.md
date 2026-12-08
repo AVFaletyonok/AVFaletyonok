@@ -34,11 +34,21 @@ If you would like to add such card, feel free and visit this project readme.
 
 ### My projects
 
-#### Some of my Academic projects in School-21:
+#### Some of my academic projects in Innopolis University course  
+"Разработка ПО с применением технологий Java Enterprise Edition" (middle java-разработчик)
+- [MVP bank service](https://github.com/AVFaletyonok/JavaEE_Innopolis/tree/homeworks/homework01/FinalAttestation) | Java, Spring Boot 3, PostgreSQL, Flyway, Kafka, Mail smtp sender;
+- [Earthquake service](https://github.com/AVFaletyonok/JavaEE_Innopolis/tree/master/III_Spring%26SpringBoot/3.3.2_SpringH2Population) | Java, Spring Boot 3, PostgreSQL, Spring RestClient;
+- [Student service](https://github.com/AVFaletyonok/JavaEE_Innopolis/tree/homeworks/homework01/III_Spring%26SpringBoot/3.4.0_SpringKafka) | Java, Spring Boot 3, PostgreSQL, Spring RestClient, Spring AOP, Kafka;
+- [Note service](https://github.com/AVFaletyonok/JavaEE_Innopolis/tree/master/III_Spring%26SpringBoot/3.1.4_SpringBootSetting) | Java, Spring Boot 3, PostgreSQL, Actuator (health, prometheus endpoint).
+
+
+#### Some of my academic projects in School-21:
+- [JavaSpring_TicTacToe](https://github.com/AVFaletyonok/JavaSpringTicTacToe) | Java, Spring Boot 3, PostgreSQL;
+  
 
 - [Machine learning: Project_1_Introduction](https://github.com/AVFaletyonok/PythonMachineLearning/tree/master/ML.Project_1);
 - [Machine learning: Project_2_Supervised_learning](https://github.com/AVFaletyonok/PythonMachineLearning/tree/master/ML2_Supervised_learning);
-- [Machine learning: Project_3_Validation](https://github.com/AVFaletyonok/PythonMachineLearning/tree/master/ML3_Validation).
+- [Machine learning: Project_3_Validation](https://github.com/AVFaletyonok/PythonMachineLearning/tree/master/ML3_Validation).  
   
 
 - [C_Tetris](https://github.com/AVFaletyonok/C_Tetris): an implementation of the Tetris game in the C;
